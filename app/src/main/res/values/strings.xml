@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SmartPantryList</string>
+    <string-array name="sort_options">
+        <item>Nama (A-Z)</item>
+        <item>Kadaluarsa Terdekat</item>
+    </string-array>
+</resources>

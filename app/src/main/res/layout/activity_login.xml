@@ -1,0 +1,130 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#D9CAED"
+    android:padding="24dp"
+    tools:context=".LoginActivity">
+
+    <!-- 🛒 Area atas: animasi + keranjang -->
+    <FrameLayout
+        android:id="@+id/topArea"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="30dp"
+        android:layout_marginBottom="8dp">
+
+        <!-- Keranjang -->
+        <ImageView
+            android:id="@+id/cartImage"
+            android:layout_width="170dp"
+            android:layout_height="134dp"
+            android:layout_gravity="center_horizontal|bottom"
+            android:contentDescription="Keranjang"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_shopping_cart" />
+
+        <!-- Buah di atas keranjang -->
+        <ImageView
+            android:id="@+id/fruitImage"
+            android:layout_width="86dp"
+            android:layout_height="81dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="110dp"
+            android:contentDescription="Buah"
+            android:elevation="8dp"
+            android:src="@drawable/ic_fruit" />
+
+    </FrameLayout>
+
+    <!-- 🔹 Judul -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/topArea"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:text="Smart Pantry List"
+        android:textColor="#2E3A59"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <!-- 🔹 CardView Login -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/loginCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvTitle"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#FFFFFF"
+        android:elevation="4dp"
+        android:padding="24dp"
+        app:cardCornerRadius="16dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvLoginTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:text="Login Akun"
+                android:textColor="#2E3A59"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/emailField"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/tvLoginTitle"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/rounded_edittext"
+                android:drawableStart="@android:drawable/ic_dialog_email"
+                android:hint="Email"
+                android:inputType="textEmailAddress"
+                android:padding="12dp" />
+
+            <EditText
+                android:id="@+id/passwordField"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/emailField"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/rounded_edittext"
+                android:drawableStart="@android:drawable/ic_lock_idle_lock"
+                android:hint="Password"
+                android:inputType="textPassword"
+                android:padding="12dp" />
+
+            <Button
+                android:id="@+id/loginBtn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/passwordField"
+                android:layout_marginTop="20dp"
+                android:backgroundTint="#3F51B5"
+                android:text="Login"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/goToRegisterBtn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/loginBtn"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="#E8EAF6"
+                android:text="Belum punya akun? Daftar di sini"
+                android:textAllCaps="false"
+                android:textColor="#3F51B5" />
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+
+</RelativeLayout>
